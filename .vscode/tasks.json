@@ -1,0 +1,13 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build and run",
+            "type": "shell",
+            "command": "g++ -std=c++17 ${file} -o ${fileDirname}/a.out && ${fileDirname}/a.out",
+            "group": "build",
+            "problemMatcher": ["$gcc"],
+            "detail": "Compile and run the active file"
+        }
+    ]
+}
