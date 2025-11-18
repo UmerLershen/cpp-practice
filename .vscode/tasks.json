@@ -1,13 +1,14 @@
-{
+
+   {
     "version": "2.0.0",
     "tasks": [
         {
-            "label": "build and run",
+            "label": "Build and Run",
             "type": "shell",
-            "command": "g++ -std=c++17 ${file} -o ${fileDirname}/a.out && ${fileDirname}/a.out",
-            "group": "build",
+            "command": "g++ -std=c++17 ${file} -o ${fileDirname}/${fileBasenameNoExtension} && ${fileDirname}/${fileBasenameNoExtension}",
+             "group": { "kind": "build", "isDefault": true },
             "problemMatcher": ["$gcc"],
-            "detail": "Compile and run the active file"
+            "detail": "Compile and run the active C++ file"
         }
     ]
 }
