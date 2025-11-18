@@ -1,4 +1,5 @@
 #include <iostream>
+#include<string>
 using namespace std;
 
 /* there are many different types of variables
@@ -48,5 +49,7 @@ int main(){
     cout << "These variables were declared in the same line: \n";
     cout << x << " " << y << " " << z<< endl;
     cout << myName << " " << myCollege<<endl;
+
+    return 0;
 
 }
